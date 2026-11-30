@@ -26,7 +26,8 @@ https://github.com/soheilon21-a11y/live-meeting-legal-companion
 🌐 Docs: 
 https://soheilon21-a11y.github.io/live-meeting-legal-companion/
 
-### 🧠 Post-Meeting Legal Analyzer
+### 🧠 Post-Meeting Legal Analyzer (Karnam)
+
 
 A privacy-first LegalTech application for analyzing post-meeting legal 
 transcripts. Extracts obligations, risks, and action items with verbatim 
@@ -46,7 +47,7 @@ and every action is stamped into a tamper-evident, hash-chained audit trail.
 🔗 Repository:
 https://github.com/soheilon21-a11y/post-meeting-legal-analyzer
 
-### **Legal Clause Analyzer v1.0**
+### **Legal Clause Analyzer v1.0** (Namag)
 
 A privacy-first LegalTech application for contract analysis using Local LLMs and Retrieval-Augmented Generation (RAG).
 
