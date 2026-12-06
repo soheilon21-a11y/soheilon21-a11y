@@ -11,6 +11,10 @@ three privacy-first legal AI tools — live meeting companion, post-meeting anal
 
 A local-first live meeting companion for legal professionals: real-time chunked transcription (faster-whisper), automatic observations during the meeting, batch speaker diarization (SpeechBrain ECAPA-TDNN), local Piper TTS read-aloud in EN + DE, and PDF export — fully offline in Docker with Ollama (Llama 3). Zero external requests.
 
+🧪 Evaluation & Testing
+
+LexEval — An experimental, report-only evaluation toolkit for Niyosh, including 20 synthetic English and German test cases. The current baseline is uncalibrated and does not represent a live model-quality benchmark.
+
 Key Features
 
 - 🎧 Live chunked transcription + auto-observations during the meeting
