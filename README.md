@@ -11,10 +11,6 @@ three privacy-first legal AI tools — live meeting companion, post-meeting anal
 
 A local-first live meeting companion for legal professionals: real-time chunked transcription (faster-whisper), automatic observations during the meeting, batch speaker diarization (SpeechBrain ECAPA-TDNN), local Piper TTS read-aloud in EN + DE, and PDF export — fully offline in Docker with Ollama (Llama 3). Zero external requests.
 
-🧪 Evaluation & Testing
-
-LexEval — An experimental, report-only evaluation toolkit for Niyosh, including 20 synthetic English and German test cases. The current baseline is uncalibrated and does not represent a live model-quality benchmark.
-
 Key Features
 
 - 🎧 Live chunked transcription + auto-observations during the meeting
@@ -28,7 +24,18 @@ Key Features
 https://github.com/soheilon21-a11y/live-meeting-legal-companion
 
 🌐 Docs: 
-https://soheilon21-a11y.github.io/live-meeting-legal-companion/
+https://soheilon21-a11y.github.io/live-meeting-legal-companion/                                                                                                    
+
+### 🧪 Evaluation & Testing — LexEval
+
+An experimental, report-only evaluation toolkit for Niyosh.
+
+- 20 synthetic English and German test cases
+- Fixture-based evaluation metrics and reporting
+- Manual GitHub Actions workflow
+- Automated upload of evaluation reports as workflow artifacts
+
+The current baseline is uncalibrated. LexEval does not evaluate live model outputs or establish real-world model quality.
 
 ### 🧠 Post-Meeting Legal Analyzer (Karnam)
 
