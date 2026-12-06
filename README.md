@@ -18,7 +18,7 @@ Key Features
 - 🔊 Local Piper TTS read-aloud — English + German
 - 📄 PDF export; runs fully local in Docker (Ollama Llama 3, FastAPI)
 - 🔒 Privacy-first: zero external requests, ungated models only
-- ✅ ~50 CI runs, all green
+- ✅ 51 LexEval tests passing · Manual report-only fixture CI
 
 🔗 Repository: 
 https://github.com/soheilon21-a11y/live-meeting-legal-companion
