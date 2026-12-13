@@ -37,26 +37,37 @@ An experimental, report-only evaluation toolkit for Niyosh.
 
 The current baseline is uncalibrated. LexEval does not evaluate live model outputs or establish real-world model quality.
 
-### 🧠 Post-Meeting Legal Analyzer (Karnam)
+### 🧠 Post-Meeting Legal Analyzer (KARNAM)
 
+A privacy-first LegalTech application for analyzing post-meeting legal
+transcripts. Extracts obligations, risks, and action items with verbatim
+citations from meeting transcripts and indexed reference contracts.
+AI-proposed redlines require explicit human approval/rejection, and actions
+are recorded in a tamper-evident, hash-chained audit trail.
 
-A privacy-first LegalTech application for analyzing post-meeting legal 
-transcripts. Extracts obligations, risks, and action items with verbatim 
-citations from both the meeting transcript AND the indexed reference 
-contract. AI-proposed redlines require explicit human approve/reject, 
-and every action is stamped into a tamper-evident, hash-chained audit trail.
+Includes **LexEval CI**, a deterministic evaluation harness for testing
+retrieval, citations, structured outputs, and prompt-injection robustness.
 
 **Key Features**
 
-- 🤖 Local LLM (Ollama + llama3) + nomic-embed-text embeddings
-- 🔎 RAG with Qdrant + token/context optimizer
-- 🔐 No tokens or logins for daily use — attributed to the matter owner
-- 📄 Professional PDF reports (analysis + redline review)
+- 🤖 Local AI inference with Ollama, llama3, and nomic-embed-text
+- 🔎 RAG with Qdrant, structure-aware chunking, and token-budget utilities
+- 🧪 LexEval CI with 60 synthetic English/German legal-meeting cases
+- 📊 Retrieval Recall@k, citation integrity/support metrics, structured-output
+  validation, failure taxonomy, and prompt-injection testing
+- 🚦 Offline replay regression and required quality checks in GitHub Actions
+- 🔐 No tokens or logins for daily use — actions attributed to the matter owner
+- 📄 Professional PDF reports covering analysis and redline review
 - 🛡️ Tamper-evident, hash-chained audit trail
-- 🧪 287 tests passing, CI-verified on GitHub Actions
+- ✅ 449 tests passing, verified in GitHub Actions
 
 🔗 Repository:
 https://github.com/soheilon21-a11y/post-meeting-legal-analyzer
+
+📚 LexEval documentation:
+https://github.com/soheilon21-a11y/post-meeting-legal-analyzer/blob/main/docs/lexeval.md
+
+**Open enhancement:** Improving paraphrase and multilingual claim matching for live evaluation is tracked in [repository Issues](https://github.com/soheilon21-a11y/post-meeting-legal-analyzer/issues).
 
 ### **Legal Clause Analyzer v1.0** (Namag)
 
